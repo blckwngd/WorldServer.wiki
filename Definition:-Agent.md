@@ -4,4 +4,8 @@ This program connects to the Server, spawns an agent, controls its movements and
 
 ***
 
+For example, to have a monster roam the streets of your city, you must create an agent, which spawns an Object at its given location that provides an animated 3d model of the monster. Then the agent performs tasks like changing direction and attacking players, while updating the associated objects properties (animation, position etc).
+
+***
+
 It must be noted, that each user (or player), who interacts with the virtual space through some kind of viewer software, is represented by an agent himself. The agent code is implemented in the viewer and translates head movements, keyboard events or gestures to actions in the virtual space.
